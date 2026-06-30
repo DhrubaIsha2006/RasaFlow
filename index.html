@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=yes">
+  <title>Rasa Audio Visualizer</title>
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+<body>
+  <div class="slide">
+    <h1 class="hero-title">When Raga Meets Brain: The Rasa Map of Garaj Garaj</h1>
+    <p class="hero-description">Feel the emotional journey of Indian Classical Music – live visualized with EEG-inspired Rasa detection.</p>
+
+    <!-- Visualizer -->
+    <div class="visualizer-container" id="frequencyBars"></div>
+
+    <!-- Hidden audio -->
+    <audio id="audioPlayer" preload="auto" style="display:none;">
+      <source src="audio/garaj_garaj.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Controls -->
+    <div class="controls">
+      <button class="play-button" id="playButton" aria-label="Play/Pause">▶</button>
+      <div class="power-switch on" id="powerSwitch" role="button" tabindex="0" aria-label="Toggle visualizer">
+        <div class="power-switch-handle"></div>
+      </div>
+    </div>
+
+    <!-- Timeline -->
+    <div class="timeline">
+      <div class="timeline-bar">
+        <div class="timeline-progress" id="timelineProgress"></div>
+      </div>
+    </div>
+
+    <!-- Emotion Info -->
+    <div class="emotion-info" id="emotionInfo">
+      <div class="current-emotion">SHRINGAR</div>
+      <div class="emotion-description">Love & Romance</div>
+    </div>
+
+    <!-- Legend -->
+    <div class="legend">
+      <div class="legend-item"><div class="legend-color shanta"></div> SHANTA (Peace)</div>
+      <div class="legend-item"><div class="legend-color karuna"></div> KARUNA (Compassion)</div>
+      <div class="legend-item"><div class="legend-color raudra"></div> RAUDRA (Intensity)</div>
+      <div class="legend-item"><div class="legend-color veera"></div> VEERA (Heroic)</div>
+      <div class="legend-item"><div class="legend-color hasya"></div> HASYA (Joy)</div>
+      <div class="legend-item"><div class="legend-color bhayanak"></div> BHAYANAK (Awe)</div>
+      <div class="legend-item"><div class="legend-color shringar"></div> SHRINGAR (Love)</div>
+      <div class="legend-item"><div class="legend-color adbhuta"></div> ADBHUTA (Wonder)</div>
+    </div>
+  </div>
+
+  <script type="module" src="src/scripts/main.js"></script>
+</body>
+</html>
